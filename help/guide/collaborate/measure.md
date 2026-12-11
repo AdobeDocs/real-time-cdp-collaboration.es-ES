@@ -2,7 +2,7 @@
 title: Rendimiento de medida
 description: Mida el rendimiento de las campañas en diferentes canales. Aprenda a utilizar e interpretar varios informes.
 audience: admin, publisher, advertiser
-badgelimitedavailability: label="Disponibilidad limitada" type="Informative" url="https://helpx.adobe.com/es/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
+badgelimitedavailability: label="Disponibilidad limitada" type="Informative" url="https://helpx.adobe.com/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
 exl-id: c92b263e-1f96-49f1-841a-ef2e97a4cb9a
 TQID: https://experienceleague.adobe.com/pr-qF4sd-NHd55kxh1dCstHRnVCUEhIvtv-47-ljiu4
 product_v2:
@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ab26b139fe8ea3d22e38b234b55862c4d83b5c54
 workflow-type: tm+mt
-source-wordcount: 2776
+source-wordcount: '2776'
 ht-degree: 5%
-
 ---
-
 # Rendimiento de medida
 
 {{limited-availability-release-note}}
@@ -62,7 +60,7 @@ Para ver los informes disponibles en la pestaña de medición:
 2. Para el proyecto deseado y seleccione **[!UICONTROL Ver]**.
 3. En el proyecto, seleccione la ficha **[!UICONTROL Medida]**.
 
-Seleccione **[!UICONTROL Ver informe completo]** para acceder a los distintos informes disponibles, que se detallan a continuación.
+Select **[!UICONTROL Ver informe completo]** para acceder a los distintos informes disponibles, que se detallan a continuación.
 
 ![Cómo llegar a la ficha de medición en un proyecto.](/help/assets/collaborate/measure/measurement.gif)
 
@@ -174,7 +172,7 @@ A continuación, seleccione la campaña que desee en el menú desplegable **[!UI
 
 ![Se ha expandido la pantalla Crear informe de medición que muestra el menú desplegable ID de campaña.](/help/assets/collaborate/measure/campaign-id.png)
 
-A continuación, especifique el período que desea que abarque el informe. Seleccione **[!UICONTROL Intervalo de fechas del informe]** y, a continuación, utilice el calendario para elegir las fechas de inicio y finalización.
+A continuación, especifique el período que desea que abarque el informe. Select **[!UICONTROL Intervalo de fechas del informe]**; a continuación, use el calendario para elegir las fechas de inicio y finalización.
 
 ![La pantalla Crear informe de medición muestra el calendario del intervalo de fechas del informe.](/help/assets/collaborate/measure/report-date-range.png)
 
@@ -182,7 +180,7 @@ A continuación, especifique el período que desea que abarque el informe. Selec
 
 **Fecha de ejecución del informe**
 
-En la sección **[!UICONTROL Detalles del informe]**, elija la fecha en que se debe ejecutar el informe. Seleccione **[!UICONTROL Fecha de ejecución del informe]** y elija la fecha que prefiera en el calendario.
+En la sección **[!UICONTROL Detalles del informe]**, elija la fecha en que se debe ejecutar el informe. Select **[!UICONTROL Fecha de ejecución del informe]** y elija la fecha que prefiera en el calendario.
 
 * Si elige la fecha de hoy o una fecha pasada, el informe **Resumen de campaña** se ejecuta inmediatamente.
 * Si elige una fecha futura, el informe **Resumen de campaña** está programado para ejecutarse ese día.
@@ -235,7 +233,7 @@ Lea y siga los pasos de la sección [Crear informe de resumen de campaña](#crea
 > 
 > Por ejemplo, si el intervalo de fechas del informe finaliza el 15 de junio y la ventana retrospectiva es de 14 días, la fecha de ejecución del informe es el 30 de junio o posterior.
 
-En la sección **[!UICONTROL Detalles del informe]**, elija la fecha en que se debe ejecutar el informe. Seleccione **[!UICONTROL Fecha de ejecución del informe]** y elija la fecha que prefiera en el calendario.
+En la sección **[!UICONTROL Detalles del informe]**, elija la fecha en que se debe ejecutar el informe. Select **[!UICONTROL Fecha de ejecución del informe]** y elija la fecha que prefiera en el calendario.
 
 **Tipo de informe**
 
@@ -270,13 +268,13 @@ Una vez que esté disponible, podrá ver el informe en cualquier momento en la f
 
 Actualice la configuración de un informe de medición para asegurarse de que el informe proporcione el análisis correcto de la campaña en un período específico y se ejecute en una fecha deseada.
 
-Para empezar, vaya al espacio de trabajo del informe de medición que desee actualizar. Seleccione el icono de edición (![Editar icono](/help/assets/icons/edit.png)) junto al icono de eliminación.
+Para empezar, vaya al espacio de trabajo del informe de medición que desee actualizar. Select muestra el icono de edición (![Editar icono](/help/assets/icons/edit.png)) junto al icono de eliminación.
 
 ![Área de trabajo del informe de medición con el icono Editar resaltado.](/help/assets/collaborate/measure/edit-report.png)
 
 >[!TIP]
 >
->En la pestaña **[!UICONTROL Measure]**, vaya a la sección del informe que desee editar. Seleccione el icono de edición (![Editar icono](/help/assets/icons/edit.png)) junto a **[!UICONTROL Ver informe completo]** para actualizar su configuración.
+>En la pestaña **[!UICONTROL Measure]**, vaya a la sección del informe que desee editar. Select usa el icono de edición (![Editar icono](/help/assets/icons/edit.png)) junto a **[!UICONTROL Ver informe completo]** para actualizar su configuración.
 >![La ficha Medida resalta el icono Editar dentro de una sección del informe.](/help/assets/collaborate/measure/measure-tab-edit-report.png)
 
 El cuadro de diálogo **[!UICONTROL Editar informe de medición]** aparece con la configuración actual del informe en las secciones siguientes:
@@ -303,7 +301,7 @@ Introduzca un nombre de informe descriptivo actualizado para capturar los cambio
 
 ### Editar detalles del informe {#edit-report-details}
 
-Para programar el informe para una fecha diferente, vaya a la sección **[!UICONTROL Detalles del informe]**. Seleccione la opción de fecha de ejecución actual y, a continuación, utilice el calendario para elegir la fecha preferida.
+Para programar el informe para una fecha diferente, vaya a la sección **[!UICONTROL Detalles del informe]**. Select selecciona la opción de fecha de ejecución actual y, a continuación, utiliza el calendario para elegir la fecha que prefieras.
 
 ![Cuadro de diálogo Editar informe de medición que resalta el calendario de fechas de ejecución del informe.](/help/assets/collaborate/measure/edit-report-run-date.png)
 
